@@ -4,7 +4,8 @@
 
 ## 데모
 - 웹사이트: https://kimmygraphy.github.io/daily-calendar/
-- [Discord 메시지 캡처 / 웹사이트 캘린더 캡처 추가]
+<img src="docs/discord.png" width="400" alt="Discord 메시지">
+<img src="docs/calendar.png" width="400" alt="웹사이트 캘린더">
 
 ## 주요 기능
 - **국내 뉴스 TOP10:** 뉴스보이에서 수집
