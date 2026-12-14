@@ -32,9 +32,10 @@ cron-job.org (매일 밤 10시)
 ## 레포 구성
 | 레포 | 역할 |
 | --- | --- |
-| [newsdelivery](https://github.com/kimmygraphy/daily-calendar) | 국내 뉴스 TOP10 수집 + 웹사이트 |
+| [newsdelivery](https://github.com/kimmygraphy/daily-calendar) | 국내 뉴스 TOP10 수집 |
 | [daily-intl-news](https://github.com/kimmygraphy/daily-calendar) | 해외 뉴스 TOP10 수집·요약 |
 | [daily-econ-stats](https://github.com/kimmygraphy/daily-calendar) | 경제 지표 수집 |
+| [daily-calendar](https://github.com/kimmygraphy/daily-calendar) | 웹사이트 구현 |
 
 ## 기술 스택
 - 수집: Python 크롤링
