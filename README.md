@@ -4,7 +4,12 @@
 
 ## 데모
 - 웹사이트: https://kimmygraphy.github.io/daily-calendar/
+- 디스코드 메세지
+  
 <img src="doc/discord.jpeg" width="400" alt="Discord 메시지">
+
+- 웹사이트
+  
 <img src="doc/calendar.jpeg" width="400" alt="웹사이트 캘린더">
 
 ## 주요 기능
