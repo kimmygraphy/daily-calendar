@@ -29,6 +29,13 @@ cron-job.org (매일 밤 10시)
   → HTML 웹사이트 (캘린더 조회)
 ```
 
+## 레포 구성
+| 레포 | 역할 |
+| --- | --- |
+| [newsdelivery](https://github.com/kimmygraphy/daily-calendar) | 국내 뉴스 TOP10 수집 + 웹사이트 |
+| [daily-intl-news](https://github.com/kimmygraphy/daily-calendar) | 해외 뉴스 TOP10 수집·요약 |
+| [daily-econ-stats](https://github.com/kimmygraphy/daily-calendar) | 경제 지표 수집 |
+
 ## 기술 스택
 - 수집: Python 크롤링
 - 요약·순위(해외): Claude Haiku
